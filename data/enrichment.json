@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T21:33:24.345Z",
+  "updatedAt": "2026-12-07T22:00:04.309Z",
   "source": "IGDB",
   "games": {
     "tetris": {
@@ -365,7 +365,7 @@
         "main": 1.9,
         "extras": 4,
         "complete": 7.4,
-        "submissions": 50
+        "submissions": 52
       }
     },
     "papers": {
