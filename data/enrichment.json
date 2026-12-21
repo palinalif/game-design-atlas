@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:25:28.405Z",
+  "updatedAt": "2026-12-21T18:00:42.235Z",
   "source": "IGDB",
   "games": {
     "tetris": {
@@ -33,9 +33,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co5rav.jpg",
       "timeToBeat": {
         "main": 4.2,
-        "extras": 7,
+        "extras": 6.7,
         "complete": 14.8,
-        "submissions": 4
+        "submissions": 5
       }
     },
     "nbajam": {
@@ -66,9 +66,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co5osy.jpg",
       "timeToBeat": {
         "main": 3.5,
-        "extras": 10.1,
+        "extras": 10,
         "complete": 12.2,
-        "submissions": 7
+        "submissions": 8
       }
     },
     "chrono": {
@@ -77,9 +77,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3plw.jpg",
       "timeToBeat": {
         "main": 17.5,
-        "extras": 29.2,
+        "extras": 28.6,
         "complete": 45,
-        "submissions": 4
+        "submissions": 5
       }
     },
     "cnc": {
@@ -94,9 +94,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co721v.jpg",
       "timeToBeat": {
         "main": 8.4,
-        "extras": 13,
+        "extras": 13.5,
         "complete": 14,
-        "submissions": 8
+        "submissions": 9
       }
     },
     "pokemon": {
@@ -105,9 +105,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co5pi4.jpg",
       "timeToBeat": {
         "main": 2,
-        "extras": 38.3,
+        "extras": 38.4,
         "complete": 60,
-        "submissions": 6
+        "submissions": 7
       }
     },
     "tombraider": {
@@ -116,9 +116,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3hfx.jpg",
       "timeToBeat": {
         "main": 9,
-        "extras": 18.7,
+        "extras": 18.5,
         "complete": 24,
-        "submissions": 6
+        "submissions": 7
       }
     },
     "gt": {
@@ -144,9 +144,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocckw.jpg",
       "timeToBeat": {
         "main": null,
-        "extras": 9,
+        "extras": 9.8,
         "complete": null,
-        "submissions": 1
+        "submissions": 2
       }
     },
     "oot": {
@@ -155,9 +155,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3nnx.jpg",
       "timeToBeat": {
         "main": 8.7,
-        "extras": 31.1,
+        "extras": 31,
         "complete": 45.8,
-        "submissions": 12
+        "submissions": 13
       }
     },
     "mgs": {
@@ -168,7 +168,7 @@
         "main": null,
         "extras": 12.2,
         "complete": null,
-        "submissions": 10
+        "submissions": 11
       }
     },
     "ddr": {
@@ -187,7 +187,12 @@
       "igdbId": 913,
       "igdbUrl": "https://www.igdb.com/games/tony-hawk-s-pro-skater-2",
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1y77.jpg",
-      "timeToBeat": null
+      "timeToBeat": {
+        "main": null,
+        "extras": 13.3,
+        "complete": null,
+        "submissions": 1
+      }
     },
     "sims": {
       "igdbId": 223,
@@ -240,9 +245,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co6nqg.jpg",
       "timeToBeat": {
         "main": null,
-        "extras": 4,
-        "complete": 4,
-        "submissions": 1
+        "extras": 6,
+        "complete": null,
+        "submissions": 2
       }
     },
     "prime": {
@@ -251,9 +256,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3w4w.jpg",
       "timeToBeat": {
         "main": 7.3,
-        "extras": 13.3,
+        "extras": 13.7,
         "complete": 17.8,
-        "submissions": 4
+        "submissions": 5
       }
     },
     "warioware": {
@@ -273,9 +278,9 @@
       "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co4t8l.jpg",
       "timeToBeat": {
         "main": 4.5,
-        "extras": 10.3,
+        "extras": 10,
         "complete": 11,
-        "submissions": 7
+        "submissions": 8
       }
     },
     "ssx3": {
@@ -365,7 +370,7 @@
         "main": 1.9,
         "extras": 4,
         "complete": 7.4,
-        "submissions": 53
+        "submissions": 54
       }
     },
     "papers": {
